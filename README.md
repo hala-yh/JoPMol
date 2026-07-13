@@ -1,6 +1,6 @@
 # JoPMol
 
-A PyTorch implementation of **"Gene Expression-Informed Jointly Controlled Generative Modeling for Precision Molecular Design"** (ACM Multimedia 2026 submission).
+A PyTorch implementation of **"Gene Expression-Informed Jointly Controlled Generative Modeling for Precision Molecular Design"**. The paper has been accepted by ACM MM2026.
 
 ![Overview of JoPMol](assets/overview.png)
 
