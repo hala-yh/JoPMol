@@ -40,7 +40,7 @@ Install a CUDA-compatible PyTorch build separately when necessary. `mpi4py` also
 Before running JoPMol, place the pretrained GeneVAE checkpoint at:
 
 ```text
-models/saved_gene_vae_train_13755_gen3.pkl
+models/saved_gene_vae_train_gen3.pkl
 ```
 
 Alternatively, set its location with `JOPMOL_GENE_VAE_PATH`.

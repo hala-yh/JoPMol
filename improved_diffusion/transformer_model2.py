@@ -100,7 +100,7 @@ class TransformerNetModel2(nn.Module):
             activation_fn=nn.ReLU(),
             dropout=0.2
         )
-        default_vae_path = Path(__file__).resolve().parents[1] / "models" / "saved_gene_vae_train_13755_gen3.pkl"
+        default_vae_path = Path(__file__).resolve().parents[1] / "models" / "saved_gene_vae_train_gen3.pkl"
         vae_path = Path(
             gene_vae_path
             or os.environ.get("JOPMOL_GENE_VAE_PATH", default_vae_path)
